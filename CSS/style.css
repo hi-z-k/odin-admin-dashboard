@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.header {
+  background-color: #d5d500;
+  grid-area: header;
+}
+.sidebar {
+  background-color: blue;
+  grid-area: sidebar;
+  display: grid;
+  grid-template-areas:
+    "dashboard"
+    ".."
+    "home"
+    "profile"
+    "message"
+    "history"
+    "tasks"
+    "communities"
+    ".."
+    "settings"
+    "support"
+    "privacy";
+  justify-items: flex-start;
+  align-items: center;
+  grid-auto-rows: 2em;
+  gap: 0.5em;
+}
+.dashboard {
+  font-size: 2.3em;
+  grid-area: dashboard;
+}
+
+.home{
+    grid-area: home;
+    & .icon{
+        background-image: url();
+    }
+}
+.profile{
+    grid-area: profile;
+    & .icon{
+        background-image: url();
+    }
+}
+.message{
+    grid-area: message;
+    & .icon{
+        background-image: url();
+    }
+}
+.history{
+    grid-area: history;
+    & .icon{
+        background-image: url();
+    }
+}
+.tasks{
+    grid-area: tasks;
+    & .icon{
+        background-image: url();
+    }
+}
+.communities{
+    grid-area: communities;
+    & .icon{
+        background-image: url();
+    }
+}
+.settings{
+    grid-area: settings;
+    & .icon{
+        background-image: url();
+    }
+}
+.support{
+    grid-area: support;
+    & .icon{
+        background-image: url();
+    }
+}
+.privacy{
+    grid-area: privacy;
+    & .icon{
+        background-image: url();
+    }
+}
+.links {
+  display: grid;
+  grid-template-columns: 1em 1fr;
+  gap: 0.5em;
+  height: 1em;
+  padding: 0.5em 0 0 0.5em;
+}
+.icon {
+  background-color: wheat;
+}
+.main {
+  background-color: #f1f1f1;
+  grid-area: main;
+}
+body {
+  display: grid;
+  grid-template-columns: 16em 1fr;
+  grid-template-rows: 10em auto;
+  grid-template-areas:
+    "sidebar header"
+    "sidebar main";
+  min-height: 100vh;
+}
